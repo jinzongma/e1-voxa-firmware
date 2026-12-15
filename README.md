@@ -22,11 +22,14 @@ Required Notice: Copyright 2026 jinzongma (https://github.com/jinzongma/e1-voxa-
 
 ## 安装
 
-准备：
+先在 E1 上打开 adb（原厂固件 1.0.2）：
 
-1. E1 已经打开 adb。原厂固件 1.0.2 上，在「关于本机」里连续点 MAC 地址，然后重启 E1。
-2. 电脑上装好 adb（[Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools)）。
-3. 用 USB 连上 E1，`adb devices` 能看到它。
+1. 进入「本机设置 → 通用设置 → 关于本机」。
+2. 连续点击「SN 号码」3 次，紧接着连续点击「MAC 地址」10 次，会进入隐藏的开发者页面。
+3. 在开发者页面选择「基本设置」，打开「ADB」开关，等「正在设置」的提示消失。
+4. 重启 E1，再用能传数据的 USB 线连上电脑。
+
+然后在电脑上装好 adb（[Android SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools)），运行 `adb devices`，能看到 E1 就可以了。
 
 到 [Releases](https://github.com/jinzongma/e1-voxa-firmware/releases/latest) 下载 `e1-voxa-firmware-<版本>-arm64.tar.gz`，然后：
 
