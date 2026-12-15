@@ -1,0 +1,20 @@
+{
+  "keys": {
+    "left":  {"label": "右键", "type": "mouse", "button": "right"},
+    "right": {"label": "听写", "type": "key", "usage": "globe", "mods": []}
+  },
+  "pointerSpeed": 1.0,
+  "accelMin": 1.5,
+  "accelMax": 6,
+  "velSmoothMs": 40,
+  "scrollInvert": false,
+  "ringInvert": false,
+  "twoFingerStepPx": 10,
+  "recRate": 48000,
+  "micChannel": 0,
+  "micGain": 4,
+  "highpassHz": 100,
+  "labels": {"left": "右键", "right": "麦克风"},
+  "streamRate": 48000,
+  "wifiEnabled": true
+}

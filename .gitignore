@@ -1,0 +1,6 @@
+backend/out/
+dist/
+ui/fonts/*.ttf
+__pycache__/
+*.pyc
+.DS_Store
